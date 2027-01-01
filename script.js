@@ -14,3 +14,14 @@ function getComputerChoice() {
 }
 
 getComputerChoice();
+
+function getHumanChoice() {
+  let humanChoice = prompt("Select your move 'rock', 'paper' or 'scissors'");
+  console.log(humanChoice);
+}
+
+getHumanChoice();
+
+let humanScore = 0;
+let computerScore = 0;
+console.log(humanScore, computerScore);
