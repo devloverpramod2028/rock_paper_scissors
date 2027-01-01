@@ -2,26 +2,31 @@
 
 function getComputerChoice() {
   let computerChoice = Math.floor(Math.random() * 3);
-  console.log(computerChoice);
 
   if (computerChoice === 0) {
-    console.log("rock");
+    return "rock";
   } else if (computerChoice === 1) {
-    console.log("paper");
+    return "paper";
   } else {
-    console.log("scissors");
+    return "scissors";
   }
 }
 
-getComputerChoice();
-
 function getHumanChoice() {
-  let humanChoice = prompt("Select your move 'rock', 'paper' or 'scissors'");
-  console.log(humanChoice);
+  let userChoice = prompt("Select your move 'rock', 'paper' or 'scissors'");
+  return userChoice;
 }
-
-getHumanChoice();
 
 let humanScore = 0;
 let computerScore = 0;
-console.log(humanScore, computerScore);
+
+const humanSelection = getHumanChoice();
+const computerSelection = getComputerChoice();
+
+function playRound(humanChoice, computerChoice) {
+  if (humanChoice === computerChoice) {
+    return "Draw";
+  }
+}
+
+console.log(playRound(humanSelection, computerSelection));
