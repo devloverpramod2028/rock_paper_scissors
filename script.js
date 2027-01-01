@@ -1,8 +1,16 @@
 //Create a function that will get computer choice
 
 function getComputerChoice() {
-  let computerChoice = Math.floor(Math.random() * 3); //generate numbers from 0 to 3( 3 is exclusive can go up to 2.99999999999999...) and Math.floor() round down so it generate only 0,1, 2
+  let computerChoice = Math.floor(Math.random() * 3);
   console.log(computerChoice);
+
+  if (computerChoice === 0) {
+    console.log("rock");
+  } else if (computerChoice === 1) {
+    console.log("paper");
+  } else {
+    console.log("scissors");
+  }
 }
 
 getComputerChoice();
